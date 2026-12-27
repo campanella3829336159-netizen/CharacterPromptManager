@@ -1,0 +1,11 @@
+[project]
+name = "comfyui-character-prompt-manager"
+version = "1.0.0"
+description = "ComfyUI 角色提示词管理器：悬浮面板管理角色 / 画风 / 图片 / 视频 / LoRA 提示词，一键填入文本编码节点"
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/campanella3829336159-netizen/CharacterPromptManager"

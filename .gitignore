@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# 本地备份 / 临时文件（插件运行或改代码时产生的 .bak / .tmp）
+*.bak
+*.bak[0-9]*
+*.before-*
+*.tmp
+*.log
+
+# 用户数据（默认位于 ComfyUI/user/CharacterPromptManager，这里再兜底忽略一次）
+user/
+data.json
+campanella_presets.json
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
