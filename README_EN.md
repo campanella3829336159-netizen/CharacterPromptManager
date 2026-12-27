@@ -13,7 +13,7 @@ A character prompt manager panel for **ComfyUI**: keep character prompts, art-st
 - ⚡ **One-click fill** — write a prompt straight into a character text encoder node on the canvas (never creates nodes behind your back)
 - 🎨 **Campanella clip nodes** — `角色文本编码器` (character text encoder) and `画风提示词选择器` (art style prompt selector), switched with dropdowns
 - 💾 **Data safe by design** — stored in ComfyUI's user directory with atomic writes, daily rotating backups and automatic corrupted-file fallback; survives plugin upgrades / reinstalls
-- 🧩 **Optional integration** — if [WeiLin-ComfyUI-prompt-all-in-one](https://github.com/weilin9999/WeiLin-ComfyUI-prompt-all-in-one) is installed, prompt blocks can be edited in its visual PromptUI
+- 🧩 **Optional integration (third-party)** — if [WeiLin-ComfyUI-prompt-all-in-one](https://github.com/weilin9999/WeiLin-ComfyUI-prompt-all-in-one) (by **weilin9999**, an independent third-party author — **not part of this project**) is already installed in your ComfyUI, prompt blocks can be edited in its visual PromptUI; nothing else depends on it
 
 ## Installation
 
@@ -69,3 +69,4 @@ Writes are atomic (temp file → replace); a corrupted main file automatically f
 
 - Code: [MIT License](LICENSE)
 - UI sound effects: [Kenney — Interface Sounds](https://www.kenney.nl/) (CC0 1.0), see `js/sfx/LICENSE.txt`
+- Optional integration: [WeiLin-ComfyUI-prompt-all-in-one](https://github.com/weilin9999/WeiLin-ComfyUI-prompt-all-in-one) is an independent third-party plugin by **weilin9999**. This repository does not include its code or assets; the only connection is an optional hand-off to its PromptUI when it is installed. All credit for that plugin goes to its author.

@@ -9,7 +9,7 @@
 - ⚡ **一键写入编码节点**：点击卡片上的按钮即可把提示词覆盖写入画布上的「角色文本编码器」，不会擅自新建节点
 - 🎨 **Campanella clip 节点**：「角色文本编码器」与「画风提示词选择器」，用下拉框快速切换提示词
 - 💾 **数据不怕丢**：数据存放在 ComfyUI 用户目录，原子写入 + 每日轮换备份 + 损坏自动回退，插件升级 / 重装不影响数据
-- 🧩 **可选集成**：检测到 [WeiLin-ComfyUI-prompt-all-in-one](https://github.com/weilin9999/WeiLin-ComfyUI-prompt-all-in-one) 时，角色提示词块可就地打开它的可视化 PromptUI 编辑
+- 🧩 **可选集成（第三方）**：若你的 ComfyUI 已安装 [WeiLin-ComfyUI-prompt-all-in-one](https://github.com/weilin9999/WeiLin-ComfyUI-prompt-all-in-one)（作者 **weilin9999**，**非本项目作者，也不属于本仓库**），角色提示词块可就地调用它的可视化 PromptUI 编辑；未安装时其余功能不受影响
 
 > 已在 ComfyUI V-300 整合包（新版打包式前端）上测试。旧版前端的兼容性未验证；无需额外 Python 依赖。
 
@@ -35,9 +35,10 @@ git pull
 
 > 也可以直接下载本仓库 ZIP，解压到 `custom_nodes/CharacterPromptManager/`。
 
-### 可选依赖
+### 可选依赖（第三方插件，非本仓库内容）
 
-- **WeiLin-ComfyUI-prompt-all-in-one**：仅用于角色提示词块的「可视化编辑」按钮。未安装时插件其余功能不受影响。
+- **[WeiLin-ComfyUI-prompt-all-in-one](https://github.com/weilin9999/WeiLin-ComfyUI-prompt-all-in-one)**（作者：**weilin9999**）：这是一个**由其他作者独立开发和维护的第三方插件**，与本项目没有隶属或合作关系，本仓库也**不包含**它的任何代码或资源。
+- 本项目只是在检测到它已安装时，「角色提示词」块的「可视化编辑」按钮会调用它的 PromptUI 界面，属于可选联动；**不安装它，本插件的其余功能完全不受影响**。如需安装或反馈 WeiLin 插件的问题，请前往其原仓库。在此感谢原作者的开源工作。
 
 ---
 
@@ -137,4 +138,5 @@ CharacterPromptManager/
 
 - 本项目代码以 [MIT License](LICENSE) 开源。
 - 界面音效来自 [Kenney — Interface Sounds](https://www.kenney.nl/)（CC0 1.0），详见 `js/sfx/LICENSE.txt`。
+- 感谢 [weilin9999/WeiLin-ComfyUI-prompt-all-in-one](https://github.com/weilin9999/WeiLin-ComfyUI-prompt-all-in-one) 的作者 weilin9999：本插件仅以可选方式对接其可视化 PromptUI，该插件为第三方独立项目，相关界面与代码版权归原作者所有。
 - 感谢 ComfyUI 社区与所有开源插件作者。
